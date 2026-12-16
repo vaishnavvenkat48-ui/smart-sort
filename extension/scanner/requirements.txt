@@ -1,0 +1,4 @@
+numpy
+opencv-python<5  # 5.x removed the Haar face detector smartscan.py uses
+torch
+transformers
