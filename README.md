@@ -15,6 +15,23 @@
   then files everything into <b>A-Roll, B-Roll, Music, SFX, Voiceover, Graphics</b> and more, in one click.
 </p>
 
+<p align="center">
+  <a href="../../releases/latest"><img alt="Download Smart Sort" src="https://img.shields.io/badge/%E2%AC%87%20Download-Smart%20Sort%201.0-7c5cff?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> ·
+  <a href="#use-it">Use it</a> ·
+  <a href="#how-it-decides">How it decides</a> ·
+  <a href="#speed">Speed</a> ·
+  <a href="#customise">Customise</a> ·
+  <a href="#faq">FAQ</a>
+</p>
+
+<p align="center">
+  <img src="docs/before-after.svg" alt="Before: 12 loose files in the project panel. After: the same files filed into A-Roll, B-Roll, Music, SFX, Voiceover, Graphics, Images and Sequences bins." width="100%">
+</p>
+
 ---
 
 <table>
